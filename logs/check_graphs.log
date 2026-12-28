@@ -1,0 +1,16 @@
+ok   n=1: 1 graphs; equality for tau_B: 1, for tau_1: 1; both lists as in Theorem 1
+ok   n=2: 2 graphs; equality for tau_B: 1, for tau_1: 1; both lists as in Theorem 1
+ok   n=3: 4 graphs; equality for tau_B: 2, for tau_1: 2; both lists as in Theorem 1
+ok   n=4: 11 graphs; equality for tau_B: 2, for tau_1: 2; both lists as in Theorem 1
+ok   n=5: 34 graphs; equality for tau_B: 5, for tau_1: 4; both lists as in Theorem 1
+ok   n=6: 156 graphs; equality for tau_B: 3, for tau_1: 3; both lists as in Theorem 1
+ok   n=7: 1044 graphs; equality for tau_B: 8, for tau_1: 8; both lists as in Theorem 1
+ok   condition of Theorem 1 against the maximum cut: 195 multisets; extremal ones: [(), (1,), (4,), (5,), (1, 5), (6,), (1, 6), (7,), (1, 7), (4, 4), (8,), (1, 8), (4, 5), (9,), (1, 9), (5, 5), (10,), (1, 5, 5), (1, 10), (5, 6), (11,)]
+ok   C_5 v K_4,4 (n=13): alpha_1, tau_1, tau_B = (21, 21, 21); floor(n^2/4) = 42
+ok   C_5 v K_2,2 (n=9): alpha_1, tau_1, tau_B = (9, 9, 9); floor(n^2/4) = 20
+ok   Corollary 3: 10406 pairs (graph, triangle-independent set), 48 with equality
+ok   control: Corollary 3 with a bound smaller by 1/4 fails
+ok   n=9: 12 graphs with equality for tau_B (complete run of extremal.cpp), as in Theorem 1
+ok        and the same for tau_1
+ok   control: a missing or a wrong graph is noticed
+all ok 1 s
