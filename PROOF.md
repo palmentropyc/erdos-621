@@ -16,6 +16,8 @@ Which graphs of odd order attain (n² − 1)/4 is not treated in [NS]. The page 
 
 **Theorem 1′.** For α₁(G) + τ₁(G) = (n² − 1)/4 the list is the same, except that C₅ itself (type II with m = 0) is removed.
 
+The smallest new graph: C₅ itself (5 vertices) has equality for τ_B, and the smallest graph of type II with equality for τ₁ as well is C₅ ∨ K_{1,1}, the 5-cycle joined to an edge, with 7 vertices.
+
 Examples of type II: one block K_{t,t} is allowed exactly for t = 1 and t ≥ 4; any number of blocks is allowed if all t_i are multiples of one number q ≥ 4; blocks with t = 2 or t = 3, two blocks with t = 1, and two blocks whose t differ by 2 or 3 are not allowed.
 
 Theorem 1 follows from a statement on trigraphs. A *trigraph* G = (V, C, S) is a vertex set with two disjoint sets C and S of pairs. S(v) and C(v) are the neighbourhoods of v in the two graphs, d_v = |S(v)|, and N[v] = V ∖ (S(v) ∪ C(v)), so v ∈ N[v].

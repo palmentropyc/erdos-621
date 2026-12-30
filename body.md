@@ -1,4 +1,4 @@
-Norin and Sun answered the question (arXiv 1602.04370) and described the graphs with equality; these have an even number of vertices. What is added here is the same description for odd n, where the largest possible value is (n² − 1)/4: besides the expected graphs there is a second family, built around a 5-cycle.
+Norin and Sun answered the question (arXiv 1602.04370) and described the graphs with equality; these have an even number of vertices. What is added here is the same description for odd n, where the largest possible value is (n² − 1)/4: besides the expected graphs there is a second family, built around a 5-cycle. Its smallest member with equality in the inequality of the problem itself is C₅ ∨ K_{1,1}, a 5-cycle joined to an edge, with 7 vertices.
 
 **Statement.** For a graph G on n vertices let α₁ be the largest number of edges with at most one in every triangle of G, τ₁ the least number of edges that meet every triangle, and τ_B ≥ τ₁ the least number of edges whose deletion makes G bipartite. Problem 621 (Erdős, Gallai, Tuza) asks whether α₁ + τ₁ ≤ n²/4.
 

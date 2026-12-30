@@ -4,7 +4,7 @@ Problem 621 (Erdős, Gallai, Tuza): is α₁(G) + τ₁(G) ≤ n²/4 for every g
 (τ_B: edges to delete to make G bipartite), with equality exactly for the joins of balanced complete bipartite graphs. These have even order.
 
 Here: all graphs of odd order with α₁ + τ_B = (n² − 1)/4, the largest value possible for odd n. They are the joins of balanced complete bipartite graphs K_{t,t} with one K_{a,a+1}, and the joins of K_{t₁,t₁}, …, K_{t_m,t_m} with one 5-cycle, under a condition on the t_i (no sum of some ±t_i is 2 or 3).
-For α₁ + τ₁ the list is the same without the 5-cycle itself.
+For α₁ + τ₁ the list is the same without the 5-cycle itself, so the smallest new graph there is C₅ ∨ K_{1,1} (7 vertices).
 The identity behind the proof is contained in the computation of Norin and Sun and is written out in the public notes plasma-ai/erdos (October 2026); see `PROOF.md` for this and for older examples of odd order.
 
 - `PROOF.md` – statements and complete proofs (by hand).
